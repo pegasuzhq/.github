@@ -11,4 +11,4 @@ marketplace integrations.
 Most of our work lives in private repositories. This organisation holds our
 shared engineering defaults.
 
-[pegasuz.com.ar](https://pegasuz.com.ar)
+[pegasuz.ar](https://pegasuz.ar)
